@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://couponplace-ios-support-pages.dev/'
 languageCode = 'en-us'
 title = 'Coupon Place(iOS) Support Pages'
-theme: ["PaperMod"]
+theme = "hugo-book"
