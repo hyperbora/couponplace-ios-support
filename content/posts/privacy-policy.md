@@ -1,5 +1,5 @@
 ---
-title: 'Privacy Policy'
+title: "Privacy Policy"
 date: 2025-11-04T13:19:17+09:00
 # bookComments: false
 # bookSearchExclude: false
@@ -50,6 +50,8 @@ This application (hereinafter referred to as the "App") values user privacy and 
 
 - 본 앱은 사용자의 데이터를 제3자에게 제공하지 않습니다.
 - The App does not provide user data to third parties.
+- 단, 광고 서비스 제공을 위해 Google AdMob SDK가 제한적인 데이터를 처리할 수 있습니다.
+- However, the Google AdMob SDK may process limited data for advertising purposes.
 
 ---
 
@@ -65,7 +67,33 @@ This application (hereinafter referred to as the "App") values user privacy and 
 
 ---
 
-## 6. 개인정보 처리방침 변경 (Changes to this Policy)
+## 6. 광고 (Advertisements)
+
+본 앱은 Google AdMob을 통해 광고를 게재할 수 있습니다.  
+광고 노출 과정에서 Google은 사용자 단말의 **광고 식별자(Advertising ID)**, **기기 정보**, **앱 사용 정보** 등을 수집하거나 활용할 수 있습니다.  
+이 정보는 **개인 식별이 불가능한 형태로 처리**되며, 광고 맞춤화 및 광고 효과 분석 목적에만 사용됩니다.
+
+사용자는 iOS 설정에서 **광고 추적 제한(Tracking 제한)** 또는 **개인화 광고 비활성화**를 선택할 수 있습니다.
+
+- [Google 광고 및 개인정보 보호 정책](https://policies.google.com/technologies/ads)
+
+본 앱은 광고 SDK 외의 목적으로 어떠한 사용자 정보를 제3자에게 제공하지 않습니다.
+
+---
+
+This App may display advertisements via Google AdMob.  
+During ad display, Google may collect or use **Advertising ID**, **device information**, and **app usage data**.  
+This data is processed in a **non-personally identifiable** manner and is used solely for ad personalization and performance measurement.
+
+Users may opt out of personalized ads or limit ad tracking through their iOS device settings.
+
+- [Google Ads and Privacy Policy](https://policies.google.com/technologies/ads)
+
+Apart from the advertising SDK, this App does not provide any user data to third parties.
+
+---
+
+## 7. 개인정보 처리방침 변경 (Changes to this Policy)
 
 - 본 방침은 법령 개정이나 서비스 개선에 따라 변경될 수 있습니다.
 - 변경 시 앱 업데이트와 함께 고지합니다.
@@ -75,7 +103,7 @@ This application (hereinafter referred to as the "App") values user privacy and 
 
 ---
 
-## 7. 문의 (Contact)
+## 8. 문의 (Contact)
 
 - 문의 사항이 있을 경우, 개발자 이메일로 연락해 주시기 바랍니다.
 - 이메일: **hello.unione [at] gmail [dot] com**
